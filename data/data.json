@@ -1,0 +1,15 @@
+{
+  "saldoInicial": 500000,
+  "movimientosIniciales": [
+    { "id": 1, "tipo": "Depósito", "monto": 250000, "fecha": "01/12/2026", "descripcion": "Acreditación de sueldo" },
+    { "id": 2, "tipo": "Extracción", "monto": 200000, "fecha": "05/12/2026", "descripcion": "Pago de alquiler" },
+    { "id": 3, "tipo": "Pago de servicio", "monto": 50000, "fecha": "10/12/2026", "descripcion": "Pago de luz, diciembre" }
+  ],
+  "servicios": [
+    { "id": 1, "nombre": "Luz - Edenor", "monto": 18500, "vencimiento": "20/12/2026" },
+    { "id": 2, "nombre": "Internet - Fibertel", "monto": 24000, "vencimiento": "22/12/2026" },
+    { "id": 3, "nombre": "Gas - Metrogas", "monto": 12800, "vencimiento": "24/12/2026" },
+    { "id": 4, "nombre": "Telefonía - Movistar", "monto": 9500, "vencimiento": "26/12/2026" },
+    { "id": 5, "nombre": "Agua - AySA", "monto": 7600, "vencimiento": "28/12/2026" }
+  ]
+}
